@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Md Parto - Music Producer | SoundCloud Artist</title>
+    <meta name="description" content="Md Parto is a talented music producer. Listen to his latest tracks on SoundCloud and follow him on Instagram for updates.">
+    <meta name="keywords" content="Md Parto, music producer, SoundCloud, Instagram, music, producer">
+    <meta name="author" content="Md Parto">
+    
+    <!-- Open Graph Meta Tags for Social Media -->
+    <meta property="og:title" content="Md Parto - Music Producer">
+    <meta property="og:description" content="Md Parto is a talented music producer. Listen to his latest tracks on SoundCloud and follow him on Instagram for updates.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-domain.com">
+    <meta property="og:image" content="/templates/Screenshot 2025-04-08 012709.png">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Md Parto - Music Producer">
+    <meta name="twitter:description" content="Md Parto is a talented music producer. Listen to his latest tracks on SoundCloud and follow him on Instagram for updates.">
+    <meta name="twitter:image" content="/templates/Screenshot 2025-04-08 012709.png">
+    
+    <!-- Robots Meta Tag -->
+    <meta name="robots" content="index, follow">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://your-domain.com">
+    
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" />
+    
+    <link rel="stylesheet" href="../static/styles.css">
+    
+    <!-- Structured Data for Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Md Parto",
+        "jobTitle": "Music Producer",
+        "url": "https://your-domain.com",
+        "sameAs": [
+            "https://soundcloud.com/parto-984117065",
+            "https://www.instagram.com/md_parto"
+        ],
+        "image": "/templates/Screenshot 2025-04-08 012709.png",
+        "description": "Md Parto is a talented music producer. Listen to his latest tracks on SoundCloud and follow him on Instagram for updates."
+    }
+    </script>
+</head>
+<body class="dark-theme">
+    <button id="theme-toggle" class="theme-toggle">
+        <span class="theme-toggle-dark">🌙</span>
+        <span class="theme-toggle-light">☀️</span>
+    </button>
+    <div class="container">
+        <div class="profile">
+            <div class="profile-image">
+                <img src="./Screenshot 2025-04-08 012709.png" alt="Md Parto - Music Producer Profile Photo">
+            </div>
+            <h1 class="name">Md Parto</h1>
+            <p class="occupation">Music Producer</p>
+            
+            <div class="links">
+                <a href="https://soundcloud.com/parto-984117065?ref=clipboard&p=a&c=1&si=8e6a5916615e4cbbb23c14194fd3f895&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" class="link-item" title="Listen to Md Parto's music on SoundCloud">
+                    <span class="icon">🎵</span>
+                    <span class="link-text">SoundCloud</span>
+                </a>
+                <a href="https://reymit.ir/mdparto" class="link-item" title="Visit Md Parto's Reymit profile">
+                    <span class="icon">🎧</span>
+                    <span class="link-text">Reymit</span>
+                </a>
+                <a href="https://uploadkon.ir/uploads/ceae07_25Mixdown-2-2-.mp3" class="link-item" title="Download Md Parto's latest music">
+                    <span class="icon">🎼</span>
+                    <span class="link-text">My New Music</span>
+                </a>
+                <a href="https://www.instagram.com/md_parto?utm_source=qr&igsh=aWZvOWlncDdwZ2pl" class="link-item" title="Follow Md Parto on Instagram">
+                    <span class="icon">📸</span>
+                    <span class="link-text">Instagram</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+
+        // Check if user has a saved theme preference
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) {
+            body.className = savedTheme;
+        }
+
+        themeToggle.addEventListener('click', () => {
+            if (body.classList.contains('dark-theme')) {
+                body.classList.replace('dark-theme', 'light-theme');
+                localStorage.setItem('theme', 'light-theme');
+            } else {
+                body.classList.replace('light-theme', 'dark-theme');
+                localStorage.setItem('theme', 'dark-theme');
+            }
+        });
+    </script>
+</body>
+</html> 
